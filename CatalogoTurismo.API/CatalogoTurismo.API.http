@@ -1,0 +1,6 @@
+@CatalogoTurismo.API_HostAddress = http://localhost:5287
+
+GET {{CatalogoTurismo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
